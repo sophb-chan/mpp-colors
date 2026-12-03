@@ -94,6 +94,8 @@ function normalize(text) {
 	return normalized;
 }
 function search(query) {
+	query = query.trim();
+
 	if (!query) {
 		searchInput.title = 'Type something to search...';
 		const colorDivs = [...colorsDiv.children];
